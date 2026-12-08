@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0011-container-with-most-water](https://github.com/ankitraj477/Leetcode_probs/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/ankitraj477/Leetcode_probs/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/ankitraj477/Leetcode_probs/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/ankitraj477/Leetcode_probs/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/ankitraj477/Leetcode_probs/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ankitraj477/Leetcode_probs/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/ankitraj477/Leetcode_probs/tree/master/0189-rotate-array) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0001-two-sum](https://github.com/ankitraj477/Leetcode_probs/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/ankitraj477/Leetcode_probs/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/ankitraj477/Leetcode_probs/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/ankitraj477/Leetcode_probs/tree/master/0242-valid-anagram) |
 | [0525-contiguous-array](https://github.com/ankitraj477/Leetcode_probs/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ankitraj477/Leetcode_probs/tree/master/0560-subarray-sum-equals-k) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/ankitraj477/Leetcode_probs/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/ankitraj477/Leetcode_probs/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/ankitraj477/Leetcode_probs/tree/master/0242-valid-anagram) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ankitraj477/Leetcode_probs/tree/master/0628-maximum-product-of-three-numbers) |
@@ -138,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/ankitraj477/Leetcode_probs/tree/master/0006-zigzag-conversion) |
+| [0049-group-anagrams](https://github.com/ankitraj477/Leetcode_probs/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/ankitraj477/Leetcode_probs/tree/master/0242-valid-anagram) |
 | [3498-reverse-degree-of-a-string](https://github.com/ankitraj477/Leetcode_probs/tree/master/3498-reverse-degree-of-a-string) |
 ## Breadth-First Search
