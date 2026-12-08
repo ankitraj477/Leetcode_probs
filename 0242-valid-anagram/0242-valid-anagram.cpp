@@ -1,19 +1,14 @@
 class Solution {
 public:
     bool isAnagram(string s, string t) {
-        int s_len=s.length();
-        int t_len=t.length();
+        if(s.length()!=t.length()) return false;
+        unordered_map<int,int> mp;
 
-        if(s_len!=t_len) return false;
-
-        unordered_map<char,int> mp;
-
-        for(int i=0;i<s_len;i++){
+        for(int i=0;i<s.length();i++){
             mp[s[i]]++;
         }
 
-        for(int i=0;i<t_len;i++){
-            
+        for(int i=0;i<t.length();i++){
             if(mp.find(t[i])==mp.end()){
                 return false;
             }else{
