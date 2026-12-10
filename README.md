@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ankitraj477/Leetcode_probs/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/ankitraj477/Leetcode_probs/tree/master/0007-reverse-integer) |
 | [0070-climbing-stairs](https://github.com/ankitraj477/Leetcode_probs/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/ankitraj477/Leetcode_probs/tree/master/0189-rotate-array) |
@@ -179,4 +180,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/ankitraj477/Leetcode_probs/tree/master/0070-climbing-stairs) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/ankitraj477/Leetcode_probs/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/ankitraj477/Leetcode_probs/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
