@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ankitraj477/Leetcode_probs/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/ankitraj477/Leetcode_probs/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/ankitraj477/Leetcode_probs/tree/master/0238-product-of-array-except-self) |
+| [0347-top-k-frequent-elements](https://github.com/ankitraj477/Leetcode_probs/tree/master/0347-top-k-frequent-elements) |
 | [0525-contiguous-array](https://github.com/ankitraj477/Leetcode_probs/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ankitraj477/Leetcode_probs/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ankitraj477/Leetcode_probs/tree/master/0628-maximum-product-of-three-numbers) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0041-first-missing-positive](https://github.com/ankitraj477/Leetcode_probs/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/ankitraj477/Leetcode_probs/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/ankitraj477/Leetcode_probs/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/ankitraj477/Leetcode_probs/tree/master/0347-top-k-frequent-elements) |
 | [0525-contiguous-array](https://github.com/ankitraj477/Leetcode_probs/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ankitraj477/Leetcode_probs/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ankitraj477/Leetcode_probs/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0049-group-anagrams](https://github.com/ankitraj477/Leetcode_probs/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/ankitraj477/Leetcode_probs/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/ankitraj477/Leetcode_probs/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/ankitraj477/Leetcode_probs/tree/master/0347-top-k-frequent-elements) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ankitraj477/Leetcode_probs/tree/master/0628-maximum-product-of-three-numbers) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ankitraj477/Leetcode_probs/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ankitraj477/Leetcode_probs/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -131,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/ankitraj477/Leetcode_probs/tree/master/0347-top-k-frequent-elements) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ankitraj477/Leetcode_probs/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Two Pointers
 |  |
@@ -160,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ankitraj477/Leetcode_probs/tree/master/0004-median-of-two-sorted-arrays) |
+| [0347-top-k-frequent-elements](https://github.com/ankitraj477/Leetcode_probs/tree/master/0347-top-k-frequent-elements) |
 ## Simulation
 |  |
 | ------- |
@@ -188,4 +193,16 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ankitraj477/Leetcode_probs/tree/master/0002-add-two-numbers) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ankitraj477/Leetcode_probs/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ankitraj477/Leetcode_probs/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ankitraj477/Leetcode_probs/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
